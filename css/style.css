@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E9EEF0;
+    color: #142B45;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    width: 100%;
+    height: 85px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    border-bottom: 2px solid #142B45;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 65px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo-area h1 {
+    font-size: 25px;
+    color: #142B45;
+}
+
+.menu-button {
+    background-color: #142B45;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-size: 15px;
+}
+
+.menu-button:hover {
+    background-color: #197C78;
+}
+
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #197C78;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    width: 100%;
+    height: 300px;
+    background-color: #197C78;
+    border: 3px solid #142B45;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* BARRA DE PESQUISA */
+
+.search {
+    width: 100%;
+    margin: 15px 0 30px;
+}
+
+.search input {
+    width: 100%;
+    height: 48px;
+    border: 2px solid #142B45;
+    border-radius: 30px;
+    padding: 0 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search input:focus {
+    border-color: #197C78;
+}
+
+
+/* EVENTOS SELECIONADOS */
+
+.events-title {
+    font-size: 23px;
+    margin-bottom: 18px;
+    color: #142B45;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 20px;
+}
+
+.event-card {
+    display: flex;
+    align-items: center;
+    background-color: #142B45;
+    border: 2px solid #142B45;
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 110px;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: scale(1.02);
+}
+
+.event-card img {
+    width: 50%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.event-info {
+    width: 50%;
+    padding: 12px;
+    color: #FFFFFF;
+}
+
+.event-info h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.event-info p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.event-info a {
+    display: inline-block;
+    background-color: #B7D83D;
+    color: #142B45;
+    padding: 7px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* FUNCIONALIDADE PRINCIPAL */
+
+.feature {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: #197C78;
+    color: #FFFFFF;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.feature h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.feature a {
+    display: inline-block;
+    background-color: #B7D83D;
+    color: #142B45;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #142B45;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer a:hover {
+    color: #B7D83D;
+}
+
+
+/* PÁGINAS INTERNAS */
+
+.page-title {
+    font-size: 28px;
+    margin: 25px 0;
+}
+
+.event-details {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.event-details img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.event-details h2 {
+    margin: 20px 0 10px;
+}
+
+.event-details p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.action-button {
+    display: inline-block;
+    background-color: #B7D83D;
+    color: #142B45;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.action-button:hover {
+    background-color: #F28B52;
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 0 4%;
+        height: 75px;
+    }
+
+    .logo {
+        width: 50px;
+    }
+
+    .logo-area h1 {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    .banner {
+        height: 200px;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-card {
+        min-height: 100px;
+    }
+
+    .event-card img {
+        height: 100px;
+    }
+
+    .feature {
+        padding: 20px;
+    }
+}
+
+.eventos-banner {
+    background: #142B45;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.eventos-banner h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.eventos-banner p {
+    font-size: 17px;
+}
+
+.pagina-eventos {
+    background: #E9EEF0;
+    padding: 40px 5%;
+}
+
+.pagina-eventos h2 {
+    color: #142B45;
+    font-size: 27px;
+    margin: 30px 0 20px;
+}
+
+.pesquisa-eventos {
+    margin-bottom: 30px;
+}
+
+.pesquisa-eventos input {
+    width: 100%;
+    padding: 16px 22px;
+    border: 2px solid #142B45;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+}
+
+.filtros {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.filtro {
+    background: white;
+    color: #142B45;
+    border: 2px solid #142B45;
+    padding: 10px 23px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.filtro:hover,
+.filtro.selecionado {
+    background: #B7D83D;
+    border-color: #B7D83D;
+    color: #142B45;
+}
+
+.lista-eventos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card-evento {
+    background: #142B45;
+    border-radius: 22px;
+    overflow: hidden;
+    display: flex;
+    min-height: 230px;
+    color: white;
+}
+
+.card-evento img {
+    width: 42%;
+    object-fit: cover;
+}
+
+.info-evento {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9px;
+}
+
+.info-evento h3 {
+    font-size: 20px;
+    color: white;
+}
+
+.info-evento p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.categoria {
+    background: #197C78;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.data,
+.local {
+    color: #DCE5E8;
+}
+
+.botao-evento {
+    background: #B7D83D;
+    color: #142B45;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 22px;
+    font-weight: bold;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+.botao-evento:hover {
+    background: #197C78;
+    color: white;
+}
+
+#mensagem-vazia {
+    display: none;
+    color: #142B45;
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
+
+.rodape {
+    background: #142B45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+    .lista-eventos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .card-evento {
+        flex-direction: column;
+    }
+
+    .card-evento img {
+        width: 100%;
+        height: 190px;
+    }
+
+    .eventos-banner h1 {
+        font-size: 25px;
+    }
+
+    .filtros {
+        gap: 8px;
+    }
+}
